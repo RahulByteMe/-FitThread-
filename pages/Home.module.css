@@ -1,0 +1,152 @@
+.home {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ── STITCH BAR ── the signature element: dashed stitch lines like real denim */
+.stitchBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px 24px;
+  width: 100%;
+}
+.stitch {
+  display: block;
+  width: 12px;
+  height: 2px;
+  background: var(--stitch);
+  opacity: 0.35;
+  border-radius: 1px;
+}
+
+/* ── HERO ── */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 32px 24px;
+  width: 100%;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--stitch);
+  margin-bottom: 20px;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 14vw, 72px);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--ink);
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+.headline em {
+  font-style: italic;
+  color: var(--stitch);
+}
+
+.sub {
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--stone);
+  line-height: 1.65;
+  max-width: 300px;
+}
+
+/* ── CTAs ── */
+.ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0 32px 8px;
+  width: 100%;
+}
+
+.btnPrimary {
+  width: 100%;
+  background: var(--ink);
+  color: var(--white);
+  border: none;
+  padding: 18px 24px;
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.12s;
+}
+.btnPrimary:hover  { background: #1c1c1c; }
+.btnPrimary:active { transform: scale(0.99); }
+
+.dividerRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0;
+}
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background: var(--dust);
+}
+.dividerWord {
+  font-size: 12px;
+  color: var(--stone);
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.btnVoice {
+  width: 100%;
+  background: var(--white);
+  color: var(--ink);
+  border: 1.5px solid var(--paper-mid);
+  padding: 16px 20px;
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: border-color 0.18s, background 0.18s;
+  text-align: left;
+}
+.btnVoice:hover {
+  border-color: var(--stitch);
+  background: #f0f5f3;
+}
+.btnVoice svg { color: var(--stitch); flex-shrink: 0; }
+.btnVoice span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.btnVoice strong {
+  font-size: 14px;
+  font-weight: 500;
+  display: block;
+}
+.btnVoice small {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--stone);
+  display: block;
+}
